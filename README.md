@@ -8,13 +8,7 @@
 - 以下の**どちらか一方**:
   - **Claude API キー**(https://platform.claude.com で取得・従量課金)
   - **Claude Code**(`claude` コマンド)がインストール・ログイン済み — サブスクリプション(Pro / Max)の範囲内で実行、APIキー不要
-- 開発時のみ Node.js(インストーラー版の利用には不要)
 
-## 起動方法
-
-```
-npm start
-```
 
 ## 使い方
 
